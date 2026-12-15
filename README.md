@@ -2,7 +2,7 @@
 
 Analysis code for Paper II of the *Context-Aware Hematological Intelligence* (CAHI) series.
 
-**Notebook:** `rescuing_egfr.ipynb`
+**Notebook:** `egfr.ipynb`
 
 ## Overview
 This notebook examines how anemia prevalence, its predictors, biomarker relationships and mortality differ between adults with preserved kidney function (eGFR ≥ 60 mL/min/1.73 m²) and reduced kidney function (eGFR < 60). The data come from three NHANES cycles (2013–2018).
