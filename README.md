@@ -49,4 +49,4 @@ If you use this code, please cite:
 Adhya A, Banerjee N, Chatterjee P. Context-Aware Hematological Intelligence: II. Disease-Mediated Remodeling of Anemia in Chronic Kidney Disease. *ACS Digital Medical Engineering* (submitted).
 
 ## Contact
-Prathit Chatterjee (corresponding author): prathit.chatterjee@ihub-data.iiit.ac.in
+Prathit Chatterjee (corresponding author): prathit.chatterjee@ihub-data.iiit.ac.in, prathit@omnihemei.com
